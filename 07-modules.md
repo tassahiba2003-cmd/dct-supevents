@@ -1,3 +1,7 @@
+
+## §7 — Conception détaillée par module
+> **Dernière mise à jour** : 30 avril 2026
+...
 # TP — §7 Conception détaillée par module
 
 *Conversion depuis `tp-1.pdf`.*

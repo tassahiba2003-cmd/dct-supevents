@@ -1,5 +1,6 @@
----
-
+## §8 — Interfaces & contrats d'API
+> **Dernière mise à jour** : 30 avril 2026
+...
 
 ## §8 — Interfaces & contrats d'API
 
