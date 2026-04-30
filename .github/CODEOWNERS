@@ -1,0 +1,7 @@
+﻿# Responsabilité par défaut
+*       @tassahiba2003-cmd
+
+# Sections spécifiques
+/07-modules.md              @tassahiba2003-cmd
+/08-interfaces-api.md       @tassahiba2003-cmd
+/docs/adr/                  @tassahiba2003-cmd
